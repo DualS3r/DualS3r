@@ -71,7 +71,7 @@ Actualmente me encuentro desarrollándome en [Unknown Gravity](https://www.unkno
 
 Si tienes alguna pregunta, sugerencia o simplemente quieres ponerte en contacto, ¡no dudes en hacerlo! 
 
-- 🌍 [Web Personal (Coming soon)](https://www.duals3r.com)
+- 🌍 [Web Personal](https://www.duals3r.com)
 - 🏢 [LinkedIn](https://www.linkedin.com/in/sergio-aguado/)
 
 ¡Espero poder conectar contigo pronto y compartir conocimientos y experiencias en el fascinante mundo del desarrollo de software y blockchain!
